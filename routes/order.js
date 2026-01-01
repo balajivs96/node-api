@@ -1,5 +1,5 @@
 const express = require("express");
-const { createOrder, getOrders, getOrder } = require("../../controllers/order");
+const { createOrder, getOrders, getOrder } = require("../controllers/order");
 
 const router = express.Router();
 const { protect } = require("../middleware/auth");

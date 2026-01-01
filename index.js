@@ -1,11 +1,11 @@
 const express = require("express");
 const cors = require("cors");
 const dotenv = require("dotenv");
-const connectDB = require("../config/db");
+const connectDB = require("./config/db");
 const swaggerUi = require("swagger-ui-express");
-const swaggerDocument = require("../config/swagger.json");
+const swaggerDocument = require("./config/swagger.json");
 const errorHandler = require("./middleware/error");
-const seedProducts = require("./node-api/routes/schemaseeds/product");
+const seedProducts = require("./schemaseeds/product");
 
 dotenv.config();
 connectDB().then(async () => {
